@@ -23,6 +23,8 @@ O programa simula uma conta bancária via terminal, com menu interativo onde o u
 - Ao usar o cheque especial, uma taxa de 20% é cobrada sobre o valor utilizado
 - A taxa é quitada automaticamente no próximo depósito
 
+ Esse exercício foi retirado do Bootcamp da Globant - Java & Spring Boot AI Developer com parceria com a plataforma de ensino DIO. 
+
 ## 💻 Como executar
 
 ```bash
