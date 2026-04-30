@@ -2,7 +2,7 @@
 
 Exercício de orientação a objetos em Java simulando operações básicas de uma conta bancária com suporte a cheque especial.
 
-## 📚 Sobre o projeto
+## 📚 Sobre o exercicio
 
 O programa simula uma conta bancária via terminal, com menu interativo onde o usuário pode realizar operações como depósito, saque e pagamento de boleto, respeitando as regras de cheque especial.
 
